@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Admin Panel - Collapse</title>
+</head>
+<body>
+  <div class="container">
+    <div class="item header">
+      <div class="box x">
+        <h1>Варіант 2</h1>
+      </div>
+      <nav>
+        <a href="page1_admin.html" style="background: #ccc">Адміністратор</a>
+        <a href="page2_view.html">Клієнт (View)</a>
+      </nav>
+    </div>
+
+    <aside class="item sidebar">
+    </aside>
+
+    <main class="item main">
+
+      <div class="admin-controls">
+        <label>Заголовок блоку:</label>
+        <input type="text" id="titleInput" class="form-input" placeholder="Наприклад: Розділ 1">
+        
+        <label>Вміст блоку:</label>
+        <textarea id="contentInput" class="form-input" rows="3" placeholder="Текст всередині..."></textarea>
+        
+        <button class="btn btn-blue" onclick="addItem()">Додати в список</button>
+      </div>
+
+      <h3>Поточний список для збереження:</h3>
+      <ul id="previewList" class="preview-list">
+        <li style="color: grey; justify-content: center;">Список поки порожній</li>
+      </ul>
+
+      <hr style="width: 100%; border: 0; border-top: 1px solid #ccc; margin: 20px 0;">
+
+      <button class="btn btn-green" onclick="saveData()">Зберегти на сервер</button>
+      <p id="statusMessage" style="margin-top: 10px; font-weight: bold;"></p>
+    </main>
+
+    <div class="item right-top">Панель 1</div>
+    <div class="item right-bottom">Панель 2</div>
+
+    <footer class="item footer">
+      © Лабораторна робота
+      <div class="box y">Admin</div>
+    </footer>
+  </div>
+  <script src="script_admin.js"></script>
+</body>
+</html>

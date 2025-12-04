@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Client View - Collapse</title>
+</head>
+<body>
+  <div class="container">
+    <div class="item header">
+      <div class="box x">
+        <h1>Варіант 2</h1>
+      </div>
+      <nav>
+        <a href="page1_admin.html">Адміністратор</a>
+        <a href="page2_view.html" style="background: #ccc">Клієнт (View)</a>
+      </nav>
+    </div>
+
+    <aside class="item sidebar">
+      <h3>Інфо</h3>
+      <p>Ця сторінка працює в режимі реального часу.</p>
+      <p>Вона опитує сервер кожні 5 секунд.</p>
+    </aside>
+
+    <main class="item main">
+      <p>Нижче відображаються дані, створені на першій сторінці.</p>
+      
+      <div id="collapseContainer" class="collapse-container">
+        <div style="padding:20px; text-align:center;">Завантаження даних...</div>
+      </div>
+
+      <div style="margin-top: 15px; font-size: 12px; color: #888;">
+        Статус: <span id="lastUpdate">Очікування...</span>
+      </div>
+    </main>
+
+    <div class="item right-top">Реклама 1</div>
+    <div class="item right-bottom">Реклама 2</div>
+
+    <footer class="item footer">
+      © Лабораторна робота
+      <div class="box y">Client</div>
+    </footer>
+  </div>
+  <script src="script_view.js"></script>
+</body>
+</html>
